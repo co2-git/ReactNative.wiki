@@ -1,13 +1,17 @@
-## Home screen
+# Home screen
 
 ![Home](https://raw.githubusercontent.com/co2-git/ReactNative/master/assets/screenshots/v0.1.4/Home.png)
 
-## Init app
+# Init app
 
-### Form modal
+## Form modal
 
 ![Init app modal](https://raw.githubusercontent.com/co2-git/ReactNative/master/assets/screenshots/v0.1.1/Init_App_Modal.png)
 
-### Interactive terminal
+## Interactive terminal
 
 ![Init app terminal](https://raw.githubusercontent.com/co2-git/ReactNative/master/assets/screenshots/v0.1.1/Init_App_Terminal.png)
+
+# App info
+
+![App info](https://raw.githubusercontent.com/co2-git/ReactNative/master/assets/screenshots/v0.1.4/Info.png)
